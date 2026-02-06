@@ -1,3 +1,6 @@
+#This code sets up logging, finds files in a directory by extension, and saves query results to JSON files.
+#It also checks whether Tesseract OCR is properly installed and working.
+
 import logging
 import json
 from pathlib import Path

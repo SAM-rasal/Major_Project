@@ -1,3 +1,6 @@
+#This code defines and creates all required project folders and sets configuration values for models, databases, and logging.
+#It also stores important settings like embedding model, chunk size, and Tesseract OCR path for use across the project.
+
 import os
 from pathlib import Path
 

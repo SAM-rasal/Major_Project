@@ -1,3 +1,6 @@
+#This code reads PDF files, splits their text into smaller chunks, converts them into vectors using an AI model, and stores them in a vector database.
+#Then, it lets you ask questions and retrieves the most relevant parts from those PDFs as answers.
+
 import os
 import io
 import uuid

@@ -1,3 +1,6 @@
+#This code reads text-based PDF files, extracts their content using PyPDF2, splits the text into smaller chunks, and stores them as structured documents with metadata.
+#It logs and displays processing status and skips image files because OCR is not available.
+
 import io
 import uuid
 from pathlib import Path

@@ -1,3 +1,7 @@
+#This code creates a RAG system that loads documents, converts them into vectors using a vector database, and stores them for searching.
+#It provides an interactive mode where you can process PDFs and ask questions to retrieve relevant information from the stored documents.
+
+
 from typing import List, Dict, Any
 from pathlib import Path
 

@@ -1,3 +1,6 @@
+#This code builds a Streamlit web app that lets users upload PDFs or images, extracts their text using PDF parsing and OCR, stores it in a vector database, and searches it using embeddings.
+#When a question is asked, it retrieves relevant document chunks and uses an LLM (FLAN-T5) to generate an evidence-based answer from that content.
+
 import streamlit as st
 import uuid
 from datetime import datetime
@@ -5,8 +8,8 @@ from typing import List, Dict, Any
 
 import PyPDF2
 from PIL import Image
-from langchain.text_splitter import RecursiveCharacterTextSplitter
-from langchain.schema import Document
+from langchain_text_splitters import RecursiveCharacterTextSplitter
+from langchain_core.documents import Document
 from langchain_community.embeddings import HuggingFaceEmbeddings
 from langchain_community.vectorstores import Chroma
 

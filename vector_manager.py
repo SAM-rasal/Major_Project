@@ -1,3 +1,6 @@
+#This code manages a vector database by converting documents into embeddings and storing them using Chroma
+#It allows creating, loading, updating, and searching the vector store to retrieve documents similar to a user’s query.
+
 import uuid
 from typing import List, Optional
 from pathlib import Path
